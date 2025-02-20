@@ -1,25 +1,94 @@
-# mmse MMSE 
-## Mini_Mental_State_Examination
-This is the 
+## Mini Mental State Examination
+> **Variable Name:** Mini_Mental_State_Examination
 
-THen this is the other
+> **Code:** MMSE
 
--- | -- | --
-moca_total | MOCATOT | MoCA_Total
-moca_date | MOCADT | MoCA_Date
-moca_trial | MOCATRIA | MoCA_Trial
-moca_cube | MOCACUBE | MoCA_Cube
-moca_clock | MOCACLOK | MoCA_Clock
-moca_naming | MOCANAME | MoCA_Naming
-moca_digit | MOCADIGT | MoCA_Digit
-moca_letters | MOCALTTR | MoCA_Letters
-moca_calculation | MOCACALC | MoCA_Calculation
-moca_repetition | MOCAREPT | MoCA_Repetition
-moca_fluency | MOCAFLUE | MoCA_Fluency
-moca_abstraction | MOCAABST | MoCA_Abstraction
-moca_memory | MOCAMEM | MoCA_Memory
-moca_orientation | MOCAORIT | MoCA_Orientation
-moca_memory_index | MOCAINDX | MoCA_Memory_Index
-moca_corrected | MOCACORR | MoCA_Corrected
+> **TYPE:** Integer Timeseries
 
-</pre>
+The Mini-Mental State Examination (MMSE) is a widely used cognitive screening tool designed to assess cognitive function and detect cognitive impairment, particularly in conditions like dementia and Alzheimer's disease. It consists of a series of questions and tasks that evaluate orientation, memory, attention, language, and visuospatial skills. The test is scored out of 30 points, with higher scores indicating better cognitive function. Generally, a score of 24–30 suggests normal cognition, 19–23 indicates mild cognitive impairment, 10–18 reflects moderate cognitive impairment, and ≤9 signifies severe cognitive impairment. While the MMSE is useful for tracking cognitive changes over time, it is not a definitive diagnostic tool and should be used alongside other assessments for a comprehensive evaluation
+
+
+## Montreal Cognitive Assessment
+> **Variable Name:** MoCA_Total
+
+> **Code:** MOCATOT
+
+> **TYPE:** Integer Timeseries
+
+The Montreal Cognitive Assessment (MoCA) is a used to detect mild cognitive impairment (MCI) and early stages of dementia. It assesses various cognitive domains, including attention, memory, language, visuospatial ability, executive function, and orientation. The test is scored out of 30 points, with a score of 26 or higher generally considered normal. Scores between 18–25 suggest mild cognitive impairment, 10–17 indicate moderate impairment, and below 10 reflects severe impairment. Compared to the Mini-Mental State Examination (MMSE), the MoCA is more sensitive in detecting early cognitive decline, particularly in individuals with high education levels.
+
+The total score is comprised of individual scores:
+
+
+> **Variable Name:** MoCA_Orientation
+
+> **Code:** MOCAORIT
+
+> **TYPE:** Integer Timeseries
+
+Orientation (6 points): Evaluates awareness of time and place by asking for the current date, month, year, and location.
+
+
+> **Variable Name:** MoCA_Memory
+
+> **Code:** MOCAMEM
+
+> **TYPE:** Integer Timeseries
+
+Memory (5 points): Tests delayed recall by asking the participant to remember five words after a short delay.
+
+
+> **Variable Name:** MoCA_Attention
+
+> **Code:** MOCAATT ?
+
+> **TYPE:** Integer Timeseries
+
+Memory (5 points): Tests delayed recall by asking the participant to remember five words after a short delay.
+
+
+> **Variable Name:** MoCA_Language
+
+> **Code:** MOCALAN ?
+
+> **TYPE:** Integer Timeseries
+
+Language (3 points): Assesses sentence repetition and verbal fluency by generating words that start with a specific letter.
+
+
+> **Variable Name:** MoCA_Naming
+
+> **Code:** MOCANAM ?
+
+> **TYPE:** Integer Timeseries
+
+Naming (3 points): Requires the identification of three animals (lion, rhinoceros, and camel).
+
+
+> **Variable Name:** MoCA_Visuospatial_Executive
+
+> **Code:** MOCAVSE ?
+
+> **TYPE:** Integer Timeseries
+
+Visuospatial/Executive Function (5 points): Includes a trail-making test, cube drawing, and clock drawing to assess visual organization and problem-solving skills.
+
+
+
+> **Variable Name:** MoCA_Abstraction
+
+> **Code:** MOCAABS ?
+
+> **TYPE:** Integer Timeseries
+
+Abstraction (2 points): Requires the participant to identify conceptual similarities between two words (e.g., "train" and "bicycle" → both are modes of transportation).
+
+
+> **Variable Name:** MoCA_Delayed_Recall
+
+> **Code:** MOCADLRC ?
+
+> **TYPE:** Integer Timeseries
+
+Delayed Recall (5 points): Tests memory retention by asking the participant to recall the five previously presented words.
+
