@@ -92,3 +92,14 @@ Abstraction (2 points): Requires the participant to identify conceptual similari
 
 Delayed Recall (5 points): Tests memory retention by asking the participant to recall the five previously presented words.
 
+
+# Clinical Dementia Rating - Sum of Boxes
+> **Variable Name:** CDR_Sum_of_Boxes
+
+> **Code:** CDRSB
+
+> **TYPE:** Integer Timeseries
+
+The Clinical Dementia Rating (CDR) Sum of Boxes (CDR-SB) is a detailed scoring system used to assess the severity of cognitive impairment in individuals with dementia. It evaluates six cognitive and functional domains: memory, orientation, judgment and problem-solving, community affairs, home and hobbies, and personal care. Each domain is scored from 0 (normal) to 3 (severe impairment), and the total score ranges from 0 to 18, with higher scores indicating greater impairment.
+
+
