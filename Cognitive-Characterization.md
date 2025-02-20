@@ -93,7 +93,7 @@ Abstraction (2 points): Requires the participant to identify conceptual similari
 Delayed Recall (5 points): Tests memory retention by asking the participant to recall the five previously presented words.
 
 
-# Clinical Dementia Rating - Sum of Boxes
+## Clinical Dementia Rating - Sum of Boxes
 > **Variable Name:** CDR_Sum_of_Boxes
 
 > **Code:** CDRSB
