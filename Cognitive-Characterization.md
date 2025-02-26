@@ -3,7 +3,7 @@
 
 > **Code:** MMSE
 
-> **TYPE:** Integer Timeseries [0-30]
+> **TYPE:** Integer Timeseries [range 0-30]
 
 The Mini-Mental State Examination (MMSE) is a widely used cognitive screening tool designed to assess cognitive function and detect cognitive impairment, particularly in conditions like dementia and Alzheimer's disease. It consists of a series of questions and tasks that evaluate orientation, memory, attention, language, and visuospatial skills. The test is scored out of 30 points, with higher scores indicating better cognitive function. Generally, a score of 24–30 suggests normal cognition, 19–23 indicates mild cognitive impairment, 10–18 reflects moderate cognitive impairment, and ≤9 signifies severe cognitive impairment. While the MMSE is useful for tracking cognitive changes over time, it is not a definitive diagnostic tool and should be used alongside other assessments for a comprehensive evaluation
 
