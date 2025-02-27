@@ -10,12 +10,16 @@ Class that contains information about the audio recording with the following att
 
 > **TYPE:** String
 
-> This is the language pack that was displayed in the assessment. Can be 
+> This descibes the language of the app instructions, stimuli, including the questions, storytelling and story recall stimuli. The following values are available
 
 > * "en-US" for US English
 > * "sp-SP" for Spain Spanish
 > * "ca-SP" for Spain Catalan
 > * "se-SE" for Sweden Swedish
+
+
+
+"US-standard". Although SpeechDx is launched in multiple english speaking countries, a single language pack has been employed for English
 
 
 > ### Date of Audio clip Creation 
@@ -144,9 +148,7 @@ Site from which this particular audio clip has been obtained. SpeechDx has been 
 "Australian Imaging Biomarkers and Lifestyle Study"
 
 ## Language Pack
-Language pack the is used for this participant and all of his/her clips contributed. This descibes the language of the stimuli, including the questions, storytelling and story recall stimuli. The following values are available
 
-"US-standard". Although SpeechDx is launched in multiple english speaking countries, a single language pack has been employed for English
 
 ++++
 
