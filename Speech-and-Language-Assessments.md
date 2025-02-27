@@ -53,7 +53,7 @@ Class that contains information about the audio recording with the following att
 
 > **Variable Name:** spliceTimestamps
 
-> **TYPE:** Dictionary or Array.
+> **TYPE:** Dictionary (timestamps Array)
 
 > Array containing the timestamps of the beginning and end of any PII identified. The original format of the Dictionary includes the labels "start" and "stop"
 
@@ -121,7 +121,19 @@ Class that contains information about the audio recording with the following att
 > A string containing the full transcript of the audio clip, produced by ASR and manually edited for maximum accuracy. This string does not contain annotation like disfluencies etc. All PII sections have been replaced with the string [PII].
 
 
+> ### Word-Level Timestamped Transcription 
 
+> **Variable Name:** tokens
+
+> **TYPE:** Dictionary, with the following key-value pairs
+
+>> "start": float XXX.XX
+
+>> "end": float XXX.XX 
+
+>> "text": string
+
+> The 
 
 
 
