@@ -39,7 +39,7 @@ Class that contains information about the audio recording with the following att
 > The duration of the audio clip in seconds
 <br>
 
-> ### Original Clip contained PII  
+> ### Original Clip contained PII ? 
 
 > **Variable Name:** containsPII
 
@@ -75,7 +75,7 @@ Class that contains information about the audio recording with the following att
 > The frequency of the beep masking the PII identified in Hz. Default is 2000Hz
 <br>
 
-> ### Quality Check: Speaking in low Voice Detected
+> ### Quality Check: Speaking in low Voice Detected ?
 
 > **Variable Name:** lowVoice
 
@@ -84,7 +84,7 @@ Class that contains information about the audio recording with the following att
 > True if the reviewer has classified that the person speaking in this audio clip did so at a low volume. False if not. 
 <br>
 
-> ### Quality Check: Silence Detected instead of Voice
+> ### Quality Check: Silence Detected instead of Voice ?
 
 > **Variable Name:** silenceDetected
 
@@ -93,7 +93,7 @@ Class that contains information about the audio recording with the following att
 > True if the reviewer has not identified any voice in this audio clip, but silence throughout. False if not
 <br>
 
-> ### Quality Check: Other Voices Detected
+> ### Quality Check: Other Voices Detected ?
 
 > **Variable Name:** backgroundVoicesDetected
 
@@ -102,7 +102,7 @@ Class that contains information about the audio recording with the following att
 > True if the reviewer has identified more than one voices in the audio clip. These voices can be another person sitting next to the participant, or it could be a TV set on, or other voices that can interfere with the Automatic Speech Recognition software.
 <br>
 
-> ### Quality Check: Noise Detected in the Audio Clip
+> ### Quality Check: Noise Detected in the Audio Clip ?
 
 > **Variable Name:** noiseDetected
 
