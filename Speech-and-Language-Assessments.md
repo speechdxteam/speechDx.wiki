@@ -15,12 +15,11 @@ Class that contains information about the audio recording with the following att
 > * "en-US" for US English
 > * "sp-SP" for Spain Spanish
 > * "ca-SP" for Spain Catalan
-> * "se-SE" for Sweden Swedish
+> * "sv-SE" for Sweden Swedish
 
+> Although SpeechDx is launched in multiple english speaking countries, a single language pack has been employed for English
 
-
-"US-standard". Although SpeechDx is launched in multiple english speaking countries, a single language pack has been employed for English
-
+<br>
 
 > ### Date of Audio clip Creation 
 
@@ -29,7 +28,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Datetime
 
 > The date the audio clip was created
-
+<br>
 
 > ### Duration of Audio Clip 
 
@@ -38,7 +37,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Integer
 
 > The duration of the audio clip in seconds
-
+<br>
 
 > ### Original Clip contained PII  
 
@@ -47,7 +46,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Boolean
 
 > True if the original clip was found to contain PII, False if not. Notwithstanding the original designation, the clip and transcripts in this file should now be free of PII as a manual process of redaction has preceded.
-
+<br>
 
 > ### Timestamps of PII identified in the Review  
 
@@ -56,7 +55,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Dictionary (timestamps Array)
 
 > Array containing the timestamps of the beginning and end of any PII identified. The original format of the Dictionary includes the labels "start" and "stop"
-
+<br>
 
 > ### Date of PII redaction 
 
@@ -65,16 +64,16 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Date
 
 > Date that PII was manually redacted
-
+<br>
 
 > ### Frequency of redacted beep 
 
-> **Variable Name:** splicedBeekFrequency
+> **Variable Name:** splicedBeepFrequency
 
 > **TYPE:** Integer
 
 > The frequency of the beep masking the PII identified in Hz. Default is 2000Hz
-
+<br>
 
 > ### Quality Check: Speaking in low Voice Detected
 
@@ -83,7 +82,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Boolean
 
 > True if the reviewer has classified that the person speaking in this audio clip did so at a low volume. False if not. 
-
+<br>
 
 > ### Quality Check: Silence Detected instead of Voice
 
@@ -92,7 +91,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Boolean
 
 > True if the reviewer has not identified any voice in this audio clip, but silence throughout. False if not
-
+<br>
 
 > ### Quality Check: Other Voices Detected
 
@@ -101,7 +100,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Boolean
 
 > True if the reviewer has identified more than one voices in the audio clip. These voices can be another person sitting next to the participant, or it could be a TV set on, or other voices that can interfere with the Automatic Speech Recognition software.
-
+<br>
 
 > ### Quality Check: Noise Detected in the Audio Clip
 
@@ -110,7 +109,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** Boolean
 
 > True if the reviewer has identified excessive background noise in the audio clip. Any source of noise that interferes with the acoustic properties of the voice. False if not
-
+<br>
 
 > ### Voice Transcript
 
@@ -119,7 +118,7 @@ Class that contains information about the audio recording with the following att
 > **TYPE:** String
 
 > A string containing the full transcript of the audio clip, produced by ASR and manually edited for maximum accuracy. This string does not contain annotation like disfluencies etc. All PII sections have been replaced with the string [PII].
-
+<br>
 
 > ### Word-Level Timestamped Transcription 
 
@@ -134,8 +133,22 @@ Class that contains information about the audio recording with the following att
 >> "text": string
 
 > Each key-value pair contains a transcribed word and its beginning and ending timestamp. The timestamp is from the beginning of the audio clip and is expressed in seconds. Some of the disfluency annotations may not have the correct timestamp due to their manual placement. 
+<br>
 
-# Text Annotation
+> ### Voice _Annotated_ Transcript
+
+> **Variable Name:** annotatedTranscript
+
+> **TYPE:** String
+
+> A string containing the full transcript of the audio clip, produced by ASR and manually edited for maximum accuracy. This string contains annotations like disfluencies, pauses etc (see annotation rules below).
+
+<br>
+
+
+***
+
+# Text Annotation Rules
 <table>
   <tr>
     <th>Description of  an event</th>
@@ -231,6 +244,8 @@ Class that contains information about the audio recording with the following att
 
 
 
+
+***
 
 "Boston University ADRC 01"
 
