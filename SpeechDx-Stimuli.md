@@ -1,6 +1,5 @@
 # Order of Stimuli
 
-<small>
 <table border="1">
     <tr>
         <th>Session Number</th>
@@ -25,7 +24,7 @@
         <td>STPR1, STPIC1</td>
     <tr>
 </table>
-</small>
+
 
 # Picture Description Stimuli
 
