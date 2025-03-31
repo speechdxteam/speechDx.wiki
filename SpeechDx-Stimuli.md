@@ -1,6 +1,7 @@
 # Order of Stimuli
 
-<table style="font-size: 8px; border: 1px solid black;">
+<small>
+<table border="1">
     <tr>
         <th>Session Number</th>
         <th>Picture Description 1 (new)</th>
@@ -24,7 +25,7 @@
         <td>STPR1, STPIC1</td>
     <tr>
 </table>
-
+</small>
 
 # Picture Description Stimuli
 
