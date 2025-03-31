@@ -3,13 +3,16 @@
 All pictures have been vetted for racial, religious, gender and ethnic neutrality. 
 The same pictures are projected to all participants from all sites. 
 
-<table>
-  <tr>
-    <th>Description of  an event</th>
-    <th>Symbol</th>
-    <th>Example</th>
-    <th>![PDPIC1](https://github.com/user-attachments/assets/e1ffe298-90a1-4412-8b16-6678767eeb61)</th>
-  </tr>
-  <tr>
-
-
+<table border="1">
+    <tr>
+        <th>Item</th>
+        <th>Image</th>
+    </tr>
+    <tr>
+        <td>GitHub Image</td>
+        <td>
+            <img src="(https://github.com/user-attachments/assets/52c0498a-7c2f-47d8-85da-1fd2b5a3b3d2)"
+                 alt="Example Image" width="100">
+        </td>
+    </tr>
+</table>
