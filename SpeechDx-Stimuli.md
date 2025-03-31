@@ -1,3 +1,31 @@
+# Order of Stimuli
+
+<table border="1">
+    <tr>
+        <th>Session Number</th>
+        <th>Picture Description 1 (new)</th>
+        <th>Picture Description 2 (same)</th>
+        <th>Open Ended Question 1 (same)</th>
+        <th>Open Ended Question 2 (same)</th>
+        <th>Open Ended Question 3 (new)</th>
+        <th>Story Recall 1 (short)</th>
+        <th>Story Recall 2 (long)</th>
+        <th>Storytelling (new)</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>PDPIC2</td>
+        <td>PDPIC1</td>
+        <td>QUE1</td>
+        <td>QUE2</td>
+        <td>QUE3</td>
+        <td>STOR11</td>
+        <td>STOR21</td>
+        <td>STPR1, STPIC1</td>
+    <tr>
+</table>
+
+
 # Picture Description Stimuli
 
 All pictures have been vetted for racial, religious, gender and ethnic neutrality. 
