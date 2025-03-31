@@ -5,14 +5,69 @@ The same pictures are projected to all participants from all sites.
 
 <table border="1">
     <tr>
-        <th>Item</th>
-        <th>Image</th>
+        <th>Picture Name</th>
+        <th>Preview</th>
     </tr>
     <tr>
-        <td>GitHub Image</td>
+        <td>PDPIC1</td>
         <td>
             <img src="https://github.com/user-attachments/assets/52c0498a-7c2f-47d8-85da-1fd2b5a3b3d2"
-                 alt="Example Image" width="100">
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC2</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/ab005817-1be8-41b4-8a87-f181b9318653"
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC3</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/0ade222b-e4bf-4ff3-a8f3-baec97cd398d"
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC4</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/8cd72825-2a7c-46f8-899c-016bd4013790"
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC5</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/b293638b-e555-4734-8d20-237bfa4aba5f"
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC6</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/42026a01-f764-4ead-898f-e106a2820c4e"
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC7</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/3ce1e18d-915b-47dd-b0e9-889b19fb1abb"
+                 alt="Example Image" width="500">
+        </td>
+    </tr>
+    <tr>
+        <td>PDPIC8</td>
+        <td>
+            <img src="https://github.com/user-attachments/assets/39aa0dc7-cdc4-4995-83cf-3b23c195498f"
+                 alt="Example Image" width="500">
         </td>
     </tr>
 </table>
+
+
+
+
+
+
