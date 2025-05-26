@@ -218,47 +218,258 @@ Class that contains information about the audio recording with the following att
   </tr>
 </table>
 
+# Audio File Metafile Parameters 
+These parameters are captured at the time of the recording, and also include post processing information, such as the transcript and quality metrics
+
+## audioFile 
+Class that contains information about the audio recording with the following attributes
+
+...
 
 
 
 
+## audioFile (continued)
 
+### Hash of the audio content
 
+**Variable Name:** md5Hash  
+**TYPE:** String  
+A hexadecimal string representing the MD5 hash of the audio content. Used for verifying file integrity and detecting duplicates.  
+<br>
 
+### Audio Batch Identifier
 
+**Variable Name:** batchId  
+**TYPE:** String  
+Identifier string for the batch in which the audio was processed or collected. Helps in tracing back audio to specific collection windows.  
+<br>
 
+### Audio Session Number
 
+**Variable Name:** sessionNumber  
+**TYPE:** String  
+Unique identifier for the session during which the audio was recorded. This allows cross-referencing with session metadata.  
+<br>
 
+### Task Metadata for this Audio File
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+**Variable Name:** taskMetadata  
+**TYPE:** Dictionary  
+Contains metadata specific to the task that produced this audio file.  
+- audioStimulusId – ID of the audio stimulus used  
+- duration – Duration in seconds  
+- filename – Audio file name (e.g., task04.flac)  
+- isPromptShown – Whether a prompt was shown (Boolean)  
+- stimulusType – Type of stimulus (e.g., OPEN_ENDED_QUESTION)  
+- textStimulusId – ID of the text stimulus  
+- taskType – General task type classification  
+<br>
 
 ***
 
-"Boston University ADRC 01"
+## session
 
-"Barcelona Brain Health Institute 03"
+### Session Identifier
 
-"BarcelonaBeta Brain Research Center 04"
+**Variable Name:** id  
+**TYPE:** String (UUID)  
+A unique identifier for the entire testing session. This allows linking various test modalities and time points for the same individual.  
+<br>
 
-"Ace Alzheimer Center 05"
+### Session Number
 
-"Bogalusa Heart Study 06"
+**Variable Name:** sessionNumber  
+**TYPE:** String  
+Identifier string denoting which session this is (e.g., "session03").  
+<br>
 
-"Australian Imaging Biomarkers and Lifestyle Study"
+### sessionMetadata
 
-## Language Pack
+#### Day of the Week
+
+**Variable Name:** sessionDayOfWeek  
+**TYPE:** String  
+The day of the week when the session took place (e.g., "WEDNESDAY").  
+<br>
+
+#### Duration of the Session
+
+**Variable Name:** sessionDurationSeconds  
+**TYPE:** Integer  
+The duration of the session in seconds.  
+<br>
+
+#### Start Time of the Session
+
+**Variable Name:** sessionStartDateTime  
+**TYPE:** Datetime  
+Timestamp when the session began.  
+<br>
+
+#### End Time of the Session
+
+**Variable Name:** sessionEndDateTime  
+**TYPE:** Datetime  
+Timestamp when the session ended.  
+<br>
+
+#### Session Retake Indicator
+
+**Variable Name:** sessionRetake  
+**TYPE:** Boolean  
+True if this session was a retake. False otherwise.  
+<br>
+
+#### Session Validity Window
+
+**Variable Name:** sessionWindow  
+**TYPE:** Array of Dates  
+A two-element array marking the allowed window for session validity (start and end dates).  
+<br>
+
+### pretestMetadata
+
+Each check below verifies the conditions before the session begins.
+
+#### Background Noise Check
+
+- backgroundNoiseLevelAtStart – Integer level at session start  
+- backgroundNoiseLevelPromptShowed – Boolean indicating if a prompt to reduce noise was shown  
+<br>
+
+#### Battery Check
+
+- batteryLevelAtStart – Integer battery level at start (percentage)  
+- batteryLevelPromptShowed – Whether a prompt was shown to charge the device  
+<br>
+
+#### Brightness Check
+
+- brightnessLevelAtStart – Initial screen brightness  
+- brightnessLevelAfterPrompt – Brightness after user responded to prompt  
+- brightnessLevelPromptShowed – Whether prompt was shown to increase brightness  
+<br>
+
+#### Device Posture Check
+
+- devicePostureLevelAtStart – Integer value indicating device angle or stability  
+- devicePostureLevelPromptShowed – Prompt shown if improper angle detected  
+<br>
+
+#### Internet Connection Check
+
+- internetConnectionPresent – Boolean, True if connection is active  
+- internetConnectionLevelPromptShowed – Whether prompt to fix connectivity was shown  
+<br>
+
+#### Volume Check
+
+- volumeLevelAtStart – Integer volume level  
+- volumeLevelPromptShowed – Whether prompt to increase volume was shown  
+<br>
+
+***
+
+## tasksMetadata
+
+Each object in the tasksMetadata array represents a task the participant completed.
+
+### Common Fields for Stimulus Tasks
+
+- orderDisplayed – The position in the sequence this task appeared  
+- duration – Time taken to complete the task (seconds)  
+- filename – Audio filename associated with this task  
+- isPromptShown – Boolean, whether a prompt was shown  
+- stimulusType – Type of stimulus (e.g., OPEN_ENDED_QUESTION)  
+- taskType – General category (e.g., "Stimulus")  
+- audioStimulusId or textStimulusId – Depending on task type  
+- pictureStimulusId – Used if stimulus is image-based  
+<br>
+
+### PHQ-8 Questionnaire Task
+
+- answers – Array of integer responses to PHQ-8  
+- responseTime – Total time to answer the questionnaire (seconds)  
+- total – Score sum of all responses  
+- taskType – Always "PHQ-8"  
+<br>
+
+### Sleepiness Scale Task
+
+- sleepinessAnswer – Integer scale value indicating current sleepiness level  
+- responseTime – Response time in seconds  
+- taskType – Always "SleepinessScale"  
+<br>
+
+### Psychomotor Vigilance Task (PVT)
+
+- circlesPresented – Number of circle stimuli shown  
+- correctHitsOnCircles – Number of correct responses  
+- correctHitsReactionTime – Array of reaction times for correct hits  
+- meanCorrectHitsReactionTime – Average response time for correct hits  
+- medianCorrectHitReactionTime – Median of correct hit times  
+- minCorrectHitReactionTime / maxCorrectHitReactionTime – Min/max response time  
+- meanAllHitsReactionTime – Mean response time including all responses  
+- practiceAttempts – Number of practice rounds attempted  
+- practiceTimedOut – Boolean for timeout in practice  
+- testTimedOut – Boolean for timeout during test  
+- tapCoordinates – List of x,y coordinates where taps occurred  
+- meanTapCoordinates – Average tap location  
+- sdTapCoordinates – Standard deviation of tap coordinates  
+
+#### uiConfiguration
+
+- circleColor – 32-bit color code of circle  
+- circleDiameter – Size of circle (proportion of screen)  
+- crossColor – Color of cross distractor  
+- crossLineWidth – Line width of cross  
+- crossSize – Size of cross  
+<br>
+
+#### constants
+
+- circleProbability – Likelihood of circle appearing over cross  
+- countdown – Seconds countdown before task starts  
+- cutoffReactionTime – Time above which response is ignored  
+- delayIntervalMin/Max – Time delay ranges before showing stimulus  
+- practiceCorrectActionsInARow – Required practice successes to proceed  
+- practiceMaxAttempts – Max attempts allowed in practice  
+- predefinedShapesForPractice – List of shapes shown during practice  
+- timeoutForReaction – Time limit to respond  
+- totalNumberOfTrials – Total trials in the test  
+<br>
+
+***
+
+## person_id
+
+**Variable Name:** person_id  
+**TYPE:** Integer  
+Internal identifier for the participant. This is anonymized and does not contain PII.  
+<br>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
