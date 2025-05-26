@@ -224,13 +224,6 @@ These parameters are captured at the time of the recording, and also include pos
 ## audioFile 
 Class that contains information about the audio recording with the following attributes
 
-...
-
-
-
-
-## audioFile (continued)
-
 ### Hash of the audio content
 
 **Variable Name:** md5Hash  
@@ -285,6 +278,73 @@ Identifier string denoting which session this is (e.g., "session03").
 <br>
 
 ### sessionMetadata
+
+SESSION METADATA
+├── SCHEDULE
+│   ├── sessionDayOfWeek
+│   ├── sessionDurationSeconds
+│   ├── sessionStartDateTime
+│   ├── sessionEndDateTime
+│   └── sessionWindow
+│
+├── PRETEST
+│   ├── backgroundNoiseCheckMetadata
+│   │   ├── backgroundNoiseLevelAtStart
+│   │   └── backgroundNoiseLevelPromptShowed
+│   ├── batteryCheckMetadata
+│   │   ├── batteryLevelAtStart
+│   │   └── batteryLevelPromptShowed
+│   ├── brightnessCheckMetadata
+│   │   ├── brightnessLevelAtStart
+│   │   ├── brightnessLevelAfterPrompt
+│   │   └── brightnessLevelPromptShowed
+│   ├── devicePostureCheckMetadata
+│   │   ├── devicePostureLevelAtStart
+│   │   └── devicePostureLevelPromptShowed
+│   ├── internetConnectionCheckMetadata
+│   │   ├── internetConnectionPresent
+│   │   └── internetConnectionLevelPromptShowed
+│   └── volumeCheckMetadata
+│       ├── volumeLevelAtStart
+│       └── volumeLevelPromptShowed
+│
+├── TASKS
+│   ├── Stimulus
+│   │   ├── OPEN_ENDED_QUESTION
+│   │   ├── PICTURE_DESCRIPTION
+│   │   ├── STORY_RECALL
+│   │   └── STORY_TELLING
+│   ├── PHQ-8
+│   │   ├── answers
+│   │   ├── responseTime
+│   │   └── total
+│   ├── SleepinessScale
+│   │   ├── sleepinessAnswer
+│   │   └── responseTime
+│   └── PVT
+│       ├── circlesPresented
+│       ├── correctHitsOnCircles
+│       ├── correctHitsReactionTime
+│       ├── mean/median/min/max reaction times
+│       ├── tapCoordinates / mean / sd
+│       ├── testTimedOut / practiceTimedOut
+│       ├── uiConfiguration
+│       │   ├── circleColor
+│       │   ├── circleDiameter
+│       │   ├── crossColor
+│       │   ├── crossLineWidth
+│       │   └── crossSize
+│       └── constants
+│           ├── circleProbability
+│           ├── countdown
+│           ├── cutoffReactionTime
+│           ├── delayIntervalMin / Max
+│           ├── practiceCorrectActionsInARow
+│           ├── practiceMaxAttempts
+│           ├── predefinedShapesForPractice
+│           ├── timeoutForReaction
+│           └── totalNumberOfTrials
+
 
 #### Day of the Week
 
