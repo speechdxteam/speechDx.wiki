@@ -364,19 +364,20 @@ Each check below verifies the conditions before the session begins.
 ## session tasksMetadata
 
 Each object in the tasksMetadata array represents a task the participant completed.
+
 A total of 12 tasks are completed in each session:
-task 1. Picture Description 1 (new picture is shown in each session)
-task 2. PHQ-8 Questionaire
-task 3. Karolinska Sleepiness Scale Questionaire
-task 4. Open ended Question 1 (the same question is asked in all sessions)
-task 5. Open ended Question 2 (the same question is asked in all sessions)
-task 6. Open ended Question 3 (a new question is asked in each session)
-task 7. Picture Recall (asking to recall the picture shown in the the beginning)
-task 8. Story Recall 1 (a new short story is narrated in each session)
-task 9. Psychomotor Vigilance Test (PVT)
-task 10. Story Recall 2 (a new long story is narrated in each session)
-task 11. Story Telling (a new picture and prompt is presented in each session)
-task 12. Picture Description 2 (the same picture is shown in all sessions)
+-task 1. Picture Description 1 (new picture is shown in each session)
+-task 2. PHQ-8 Questionaire
+-task 3. Karolinska Sleepiness Scale Questionaire
+-task 4. Open ended Question 1 (the same question is asked in all sessions)
+-task 5. Open ended Question 2 (the same question is asked in all sessions)
+-task 6. Open ended Question 3 (a new question is asked in each session)
+-task 7. Picture Recall (asking to recall the picture shown in the the beginning)
+-task 8. Story Recall 1 (a new short story is narrated in each session)
+-task 9. Psychomotor Vigilance Test (PVT)
+-task 10. Story Recall 2 (a new long story is narrated in each session)
+-task 11. Story Telling (a new picture and prompt is presented in each session)
+-task 12. Picture Description 2 (the same picture is shown in all sessions)
 
 ### Common Fields for Stimulus Tasks
 
