@@ -279,6 +279,11 @@ Identifier string denoting which session this is (e.g., "session03").
 
 ### sessionMetadata
 
+## Session Metadata Structure
+
+This section outlines the hierarchical structure of session metadata captured during a clinical testing session.
+
+```
 SESSION METADATA
 ├── SCHEDULE
 │   ├── sessionDayOfWeek
@@ -344,7 +349,7 @@ SESSION METADATA
 │           ├── predefinedShapesForPractice
 │           ├── timeoutForReaction
 │           └── totalNumberOfTrials
-
+```
 
 #### Day of the Week
 
