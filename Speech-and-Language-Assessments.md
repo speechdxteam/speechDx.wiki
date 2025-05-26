@@ -218,12 +218,6 @@ Class that contains information about the audio recording with the following att
   </tr>
 </table>
 
-# Audio File Metafile Parameters 
-These parameters are captured at the time of the recording, and also include post processing information, such as the transcript and quality metrics
-
-## audioFile 
-Class that contains information about the audio recording with the following attributes
-
 ### Hash of the audio content
 
 **Variable Name:** md5Hash  
@@ -261,7 +255,10 @@ Contains metadata specific to the task that produced this audio file.
 
 ***
 
-## session
+# session Level Information
+Class with information on the entire session of which current task was part of.
+Contains information on the date and duration of the entire session, as well as stimuli and results from other tasks that were performed in this session.  
+
 
 ### Session Identifier
 
@@ -278,78 +275,6 @@ Identifier string denoting which session this is (e.g., "session03").
 <br>
 
 ### sessionMetadata
-
-## Session Metadata Structure
-
-This section outlines the hierarchical structure of session metadata captured during a clinical testing session.
-
-```
-SESSION METADATA
-├── SCHEDULE
-│   ├── sessionDayOfWeek
-│   ├── sessionDurationSeconds
-│   ├── sessionStartDateTime
-│   ├── sessionEndDateTime
-│   └── sessionWindow
-│
-├── PRETEST
-│   ├── backgroundNoiseCheckMetadata
-│   │   ├── backgroundNoiseLevelAtStart
-│   │   └── backgroundNoiseLevelPromptShowed
-│   ├── batteryCheckMetadata
-│   │   ├── batteryLevelAtStart
-│   │   └── batteryLevelPromptShowed
-│   ├── brightnessCheckMetadata
-│   │   ├── brightnessLevelAtStart
-│   │   ├── brightnessLevelAfterPrompt
-│   │   └── brightnessLevelPromptShowed
-│   ├── devicePostureCheckMetadata
-│   │   ├── devicePostureLevelAtStart
-│   │   └── devicePostureLevelPromptShowed
-│   ├── internetConnectionCheckMetadata
-│   │   ├── internetConnectionPresent
-│   │   └── internetConnectionLevelPromptShowed
-│   └── volumeCheckMetadata
-│       ├── volumeLevelAtStart
-│       └── volumeLevelPromptShowed
-│
-├── TASKS
-│   ├── Stimulus
-│   │   ├── OPEN_ENDED_QUESTION
-│   │   ├── PICTURE_DESCRIPTION
-│   │   ├── STORY_RECALL
-│   │   └── STORY_TELLING
-│   ├── PHQ-8
-│   │   ├── answers
-│   │   ├── responseTime
-│   │   └── total
-│   ├── SleepinessScale
-│   │   ├── sleepinessAnswer
-│   │   └── responseTime
-│   └── PVT
-│       ├── circlesPresented
-│       ├── correctHitsOnCircles
-│       ├── correctHitsReactionTime
-│       ├── mean/median/min/max reaction times
-│       ├── tapCoordinates / mean / sd
-│       ├── testTimedOut / practiceTimedOut
-│       ├── uiConfiguration
-│       │   ├── circleColor
-│       │   ├── circleDiameter
-│       │   ├── crossColor
-│       │   ├── crossLineWidth
-│       │   └── crossSize
-│       └── constants
-│           ├── circleProbability
-│           ├── countdown
-│           ├── cutoffReactionTime
-│           ├── delayIntervalMin / Max
-│           ├── practiceCorrectActionsInARow
-│           ├── practiceMaxAttempts
-│           ├── predefinedShapesForPractice
-│           ├── timeoutForReaction
-│           └── totalNumberOfTrials
-```
 
 #### Day of the Week
 
@@ -436,13 +361,26 @@ Each check below verifies the conditions before the session begins.
 
 ***
 
-## tasksMetadata
+## session tasksMetadata
 
 Each object in the tasksMetadata array represents a task the participant completed.
+A total of 12 tasks are completed in each session:
+task 1. Picture Description 1 (new picture is shown in each session)
+task 2. PHQ-8 Questionaire
+task 3. Karolinska Sleepiness Scale Questionaire
+task 4. Open ended Question 1 (the same question is asked in all sessions)
+task 5. Open ended Question 2 (the same question is asked in all sessions)
+task 6. Open ended Question 3 (a new question is asked in each session)
+task 7. Picture Recall (asking to recall the picture shown in the the beginning)
+task 8. Story Recall 1 (a new short story is narrated in each session)
+task 9. Psychomotor Vigilance Test (PVT)
+task 10. Story Recall 2 (a new long story is narrated in each session)
+task 11. Story Telling (a new picture and prompt is presented in each session)
+task 12. Picture Description 2 (the same picture is shown in all sessions)
 
 ### Common Fields for Stimulus Tasks
 
-- orderDisplayed – The position in the sequence this task appeared  
+- orderDisplayed – The position in the sequence this task appeared. A total of 12 tasks are completed.  
 - duration – Time taken to complete the task (seconds)  
 - filename – Audio filename associated with this task  
 - isPromptShown – Boolean, whether a prompt was shown  
