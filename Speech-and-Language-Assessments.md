@@ -1,3 +1,139 @@
+## session
+- `id` *(string)*
+- `participantUID` *(string)*
+- `pretestMetadata` *(object)*
+  - `backgroundNoiseCheckMetadata`
+    - `backgroundNoiseLevelAtStart` *(string)*
+    - `backgroundNoiseLevelPromptShowed` *(string)*
+  - `batteryCheckMetadata`
+    - `batteryLevelAtStart` *(string)*
+    - `batteryLevelPromptShowed` *(string)*
+  - `brightnessCheckMetadata`
+    - `brightnessLevelAtStart` *(string)*
+    - `brightnessLevelPromptShowed` *(string)*
+  - `devicePostureCheckMetadata`
+    - `devicePostureLevelAtStart` *(string)*
+    - `devicePostureLevelPromptShowed` *(string)*
+  - `internetConnectionCheckMetadata`
+    - `internetConnectionLevelPromptShowed` *(string)*
+    - `internetConnectionPresent` *(string)*
+  - `volumeCheckMetadata`
+    - `volumeLevelAtStart` *(string)*
+    - `volumeLevelPromptShowed` *(string)*
+- `sessionNumber` *(string)*
+- `sessionMetadata` *(object)*
+  - `sessionDayOfWeek` *(string)*
+  - `sessionDurationSeconds` *(string)*
+  - `sessionEndDateTime` *(string)*
+  - `sessionNumber` *(string)*
+  - `sessionRetake` *(string)*
+  - `sessionStartDateTime` *(string)*
+  - `sessionWindow` *(array of strings)*
+
+
+
+## Root
+- `audioFile` *(object)*
+- `session` *(object)*
+- `participantId` *(string)*
+- `siteId` *(string)*
+
+---
+
+## audioFile
+- `containsPII` *(string)*
+- `spliceTimestamps` *(array)*
+- `dateSpliced` *(string)*
+- `splicedBeepFrequency` *(string)*
+- `lowVoice` *(string)*
+- `silenceDetected` *(string)*
+- `backgroundVoicesDetected` *(string)*
+- `noiseDetected` *(string)*
+- `filename` *(string)*
+- `transcript` *(string)*
+- `tokens` *(array of objects)*
+  - `start` *(number)*
+  - `end` *(number)*
+  - `text` *(string)*
+- `md5Hash` *(string)*
+- `annotatedTranscript` *(string)*
+- `id` *(string)*
+- `batchId` *(string)*
+- `participantUID` *(string)*
+- `sessionNumber` *(string)*
+- `language` *(string)*
+- `duration` *(string)*
+- `creationDate` *(string)*
+- `taskMetadata` *(object)*
+  - `audioStimulusId` *(string)*
+  - `duration` *(string)*
+  - `filename` *(string)*
+  - `isPromptShown` *(string)*
+  - `stimulusType` *(string)*
+  - `taskType` *(string)*
+
+---
+
+
+
+---
+
+### tasksMetadata *(array of objects)*
+
+Each object may include:
+
+- `orderDisplayed` *(string)*
+- `duration` *(string)*
+- `filename` *(string)*
+- `isPromptShown` *(string)*
+- `stimulusType` *(string)*
+- `taskType` *(string)*
+
+**Optional fields depending on task type**:
+
+- `pictureStimulusId` *(string)*
+- `audioStimulusId` *(string)*
+- `textStimulusId` *(string)*
+- `answers` *(array of strings)*
+- `responseTime` *(string)*
+- `total` *(string)*
+- `sleepinessAnswer` *(string)*
+- `circlesPresented` *(string)*
+- `correctHitsOnCircles` *(string)*
+- `correctHitsReactionTime` *(array of strings)*
+- `maxCorrectHitReactionTime` *(string)*
+- `meanAllHitsReactionTime` *(string)*
+- `meanCorrectHitsReactionTime` *(string)*
+- `medianCorrectHitReactionTime` *(string)*
+- `minCorrectHitReactionTime` *(string)*
+- `practiceAttempts` *(string)*
+- `practiceTimedOut` *(string)*
+- `testTimedOut` *(string)*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Audio File Metafile Parameters 
 These parameters are captured at the time of the recording, and also include post processing information, such as the transcript and quality metrics
 
