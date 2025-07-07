@@ -1,42 +1,8 @@
-## session
-- `id` *(string)*
-- `participantUID` *(string)*
-- `pretestMetadata` *(object)*
-  - `backgroundNoiseCheckMetadata`
-    - `backgroundNoiseLevelAtStart` *(string)*
-    - `backgroundNoiseLevelPromptShowed` *(string)*
-  - `batteryCheckMetadata`
-    - `batteryLevelAtStart` *(string)*
-    - `batteryLevelPromptShowed` *(string)*
-  - `brightnessCheckMetadata`
-    - `brightnessLevelAtStart` *(string)*
-    - `brightnessLevelPromptShowed` *(string)*
-  - `devicePostureCheckMetadata`
-    - `devicePostureLevelAtStart` *(string)*
-    - `devicePostureLevelPromptShowed` *(string)*
-  - `internetConnectionCheckMetadata`
-    - `internetConnectionLevelPromptShowed` *(string)*
-    - `internetConnectionPresent` *(string)*
-  - `volumeCheckMetadata`
-    - `volumeLevelAtStart` *(string)*
-    - `volumeLevelPromptShowed` *(string)*
-- `sessionNumber` *(string)*
-- `sessionMetadata` *(object)*
-  - `sessionDayOfWeek` *(string)*
-  - `sessionDurationSeconds` *(string)*
-  - `sessionEndDateTime` *(string)*
-  - `sessionNumber` *(string)*
-  - `sessionRetake` *(string)*
-  - `sessionStartDateTime` *(string)*
-  - `sessionWindow` *(array of strings)*
 
 
 
-## Root
-- `audioFile` *(object)*
-- `session` *(object)*
-- `participantId` *(string)*
-- `siteId` *(string)*
+
+
 
 ---
 
@@ -391,9 +357,78 @@ Contains metadata specific to the task that produced this audio file.
 
 ***
 
+
+
+
+# Root Level Information Tree
+- `audioFile` *(object)*
+- `session` *(object)*
+- `participantId` *(string)*
+- `siteId` *(string)*
+
+
+### Audio File Name
+**Variable Name:** audioFile  
+**TYPE:** String  
+Identifier string containing the name of the audio file (flac) that this metafile refers to.  
+<br>
+
+### Participant ID
+**Variable Name:** participantId  
+**TYPE:** String  
+Identifier string containing the pseudoanonymized participant ID that these audio and meta files came from  
+<br>
+
+### Site ID
+**Variable Name:** siteId  
+**TYPE:** String  
+Identifier string containing the Name of the Site that this participant came from.  
+<br>
+
+### Session Number
+**Variable Name:** sessionNumber  
+**TYPE:** String  
+Identifier string denoting which session this is (e.g., "session03").  
+<br>
+
+
+
 # session Level Information
 Class with information on the entire session of which current task was part of.
 Contains information on the date and duration of the entire session, as well as stimuli and results from other tasks that were performed in this session.  
+
+## session
+- `id` *(string)*
+- `participantUID` *(string)*
+- `pretestMetadata` *(object)*
+  - `backgroundNoiseCheckMetadata`
+    - `backgroundNoiseLevelAtStart` *(string)*
+    - `backgroundNoiseLevelPromptShowed` *(string)*
+  - `batteryCheckMetadata`
+    - `batteryLevelAtStart` *(string)*
+    - `batteryLevelPromptShowed` *(string)*
+  - `brightnessCheckMetadata`
+    - `brightnessLevelAtStart` *(string)*
+    - `brightnessLevelPromptShowed` *(string)*
+  - `devicePostureCheckMetadata`
+    - `devicePostureLevelAtStart` *(string)*
+    - `devicePostureLevelPromptShowed` *(string)*
+  - `internetConnectionCheckMetadata`
+    - `internetConnectionLevelPromptShowed` *(string)*
+    - `internetConnectionPresent` *(string)*
+  - `volumeCheckMetadata`
+    - `volumeLevelAtStart` *(string)*
+    - `volumeLevelPromptShowed` *(string)*
+- `sessionNumber` *(string)*
+- `sessionMetadata` *(object)*
+  - `sessionDayOfWeek` *(string)*
+  - `sessionDurationSeconds` *(string)*
+  - `sessionEndDateTime` *(string)*
+  - `sessionNumber` *(string)*
+  - `sessionRetake` *(string)*
+  - `sessionStartDateTime` *(string)*
+  - `sessionWindow` *(array of strings)*
+
 
 
 ### Session Identifier
@@ -403,12 +438,7 @@ Contains information on the date and duration of the entire session, as well as 
 A unique identifier for the entire testing session. This allows linking various test modalities and time points for the same individual.  
 <br>
 
-### Session Number
 
-**Variable Name:** sessionNumber  
-**TYPE:** String  
-Identifier string denoting which session this is (e.g., "session03").  
-<br>
 
 ### sessionMetadata
 
@@ -496,6 +526,12 @@ Each check below verifies the conditions before the session begins.
 <br>
 
 ***
+
+
+
+
+
+
 
 ## session tasksMetadata
 
